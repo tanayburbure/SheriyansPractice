@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+#main{
+    /* background-color: rgb(227, 221, 213); */
+    height: 100%;
+    width: 100%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#nav{
+    height: 45px;
+    /* background-color: azure; */
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 24px;
+    padding: 0px 30px;
+}
+#nav h4{
+    font-size: 24px;
+    font-weight: 600
+}
+#nav i{
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 50%;
+    font-weight: 500;
+}
+#center h1{
+    padding: 15px ;
+    font-size: 9vh;
+    font-weight: 700;
+    line-height: 70px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.left{
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 500;
+    font-family: 'Courier New', Courier, monospace;
+}
+hr{
+    line-height: 3px;
+}
+
+.right{
+    padding-right: 20px;
+    padding-bottom: 5px;
+    font-size: 16px;
+    
+}
+hr{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+h3 fle{
+    display: flex;
+    justify-content: space-between;
+    /* padding-top: 10px; */
+}
+h3 i{
+    padding-left: 40px;
+    opacity: 0;
+}
+#image{
+    background-size: 40%;
+    height: 45%;
+    width: 100%;
+    background-image: url(https://plus.unsplash.com/premium_photo-1682096515837-81ef4d728980?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: 0% 30%;
+    margin-top: 4px;
+}
+.right :hover i{
+    opacity: 1;
+}

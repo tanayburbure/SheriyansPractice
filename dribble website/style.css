@@ -1,0 +1,151 @@
+@font-face {
+    font-family: font1;
+    src: url(Blackpast.ttf);
+}
+@font-face {
+    font-family: font2;
+    src: url(MonumentExtended-Regular.ttf);
+}
+@font-face {
+    font-family: font3;
+    src: url(Gilroy-Light.ttf);
+}
+@font-face {
+    font-family: font4;
+    src: url(Mluvka-Light.ttf);
+}
+@font-face {
+    font-family: font5;
+    src: url(Naville-Regular\ DEMO.ttf);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: font4;
+    
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#page1{
+  height: 100%;
+  width: 100%;
+  /* background-color: rgb(225, 225, 144); */
+}
+#page1 #nav{
+    height: 100px;
+    width: 100%;
+    /* background-color: royalblue; */
+}
+#content{
+    height: calc(100% - 100px);
+    width: 100%;
+    /* background-color: rgb(176, 209, 144); */
+}
+#nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 30px;
+}
+#nav1{
+    width: 30%;
+    height: auto;
+    /* background-color: crimson; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#nav h4{
+    font-size: 15.5px;
+    font-weight: 600;
+}
+#nav img{
+    position: relative;
+    left: -1vw;
+    height: 100px;
+}
+#nav2{
+    width: 30%;
+    height: auto;
+    /* background-color: rgb(222, 141, 157); */
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+#nav2 button{
+    font-size: 16px;
+    padding: 10px 12px;
+    border-radius: 30px;
+    font-weight: 600;
+    margin: 0px 10px;
+    font-family: font5;
+}
+#nav2 button:nth-last-child(1){
+    background-color: black;
+    color: white;
+}
+#nav2 button:nth-last-child(2){
+    background-color: rgba(193, 163, 141, 0.673);
+}
+#content{
+    height: calc(100% - 100px);
+    width: 100%;
+    /* background-color: aquamarine; */
+    padding: 11vw  19vw;
+    padding-left: 23vw;
+}
+#content h3{
+    font-family: font1;
+    letter-spacing: 2px;
+    font-size: 1.2vw;
+    font-weight: 550;
+    width: fit-content;
+    border: 2px solid transparent;
+    background-color: #f072e8d9;
+    border-radius: 50px;
+    padding: 7px 11px;
+    position: relative;
+    top: -3vw;
+    left: 8.7vw;
+}
+/* #content h3:hover{
+    transition-delay: 0.5s;
+    background-color: bisque;
+} */
+#content h1{
+    font-family: font5;
+    font-size: 3.5vw;
+    font-weight: 600;
+    letter-spacing: 2px;
+    position:relative;
+    top: 0vw;
+    left: -3.5vw;
+    text-align: center;
+    color: rgb(75, 75, 75);
+    line-height: 4.3vw;
+}
+#content h4{
+    font-family: font4;
+    font-size: 1.2vw;
+    position: relative;
+    top: 2vw;
+    left: 5vw;
+}
+#content button{
+    cursor: pointer;
+    padding: 10px 15px;
+    font-size: 1.4vw;
+    border-radius: 50px;
+    background-color: black;
+    color: rgba(167, 163, 163, 0.735);
+    font-family: font1;
+    position: relative;
+    top:5vw ;
+    left: 16.5vw;
+}
+#content button:hover{
+    color: rgb(230, 227, 227);
+}

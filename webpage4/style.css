@@ -1,0 +1,152 @@
+@font-face {
+    font-family: tanay;
+    src: url(Blackpast.ttf);
+}
+@font-face {
+    font-family: monoment;
+    src: url(Gilroy-Black.ttf);
+}
+@font-face {
+    font-family: light;
+    src: url(Gilroy-Light.ttf);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monoment;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    /* justify-content: space-between; */
+    padding:0px 90px ;
+    padding-top: 170px;
+    gap: 75px;
+}
+#left{
+    height: 100%;
+    width: 48%;
+    /* background-color: aquamarine; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+
+#left h1{
+    font-size: 85px;
+    font-weight: 600px; 
+    line-height: 100px;
+    font-family: tanay;
+}
+#bottom-left{
+    height: 40%;
+    width: 100%;
+    /* background-color: antiquewhite; */
+}
+#color{
+    /* background-color: aqua; */
+    width: fit-content;
+    padding: 6px 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    border: 1px solid black;
+}
+#color h5{
+    font-size: 20px;
+    margin-right: 10px;
+    font-family: light;
+    font-weight: 600;
+}
+#color1{
+    height: 17px;
+    width: 17px;
+    border-radius: 50%;
+    background-color: rgb(106, 63, 48);
+    margin: 3px;
+}
+#color2{
+    height: 17px;
+    width: 17px;
+    border-radius: 50%;
+    background-color: rgb(64, 52, 84);
+}
+#left h2{
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+#left p{
+    width: 75%;
+    font-family: light;
+    font-weight: 900;
+    color: #444;
+    line-height: 25px;
+}
+#right{
+    /* height: 90%; */
+    height: calc(100% - 60px);
+    width: 33%;
+    /* background-color: rgb(138, 91, 183); */
+}
+#right-top{
+    height: 40px;
+    width: 100%;
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 20px;
+}
+#right-top h4{
+    font-size: 24px;
+    font-weight: 600;
+}
+#right-top h5{
+    font-size: 17px;
+}
+#right-top i{
+    color: gold;
+}
+#right img{
+    width: 100%;
+    height: 92%;
+    object-fit: cover;
+}
+#black-gola{
+    position: absolute;
+    height: 150px;
+    width: 150px;
+    background-color: rgba(20, 20, 37, 0.957);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 40%;
+    right: 13%;
+}
+#black-gola h5{
+    font-size: 20px;
+    font-weight: 400;
+}
+#roteted{
+    position: absolute;
+    bottom: 20%;
+    right: 40%;
+    rotate: -90deg;
+    font-family: tanay;
+    font-size: 25px;
+    font-weight: 400;
+}
